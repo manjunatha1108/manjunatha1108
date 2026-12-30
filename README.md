@@ -28,6 +28,13 @@ I develop business intelligence solutions, transform data into actionable insigh
 ![REST API](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
+
+### Machine Learning & Advanced Analytics
+
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-8E44AD?style=for-the-badge)
+![ANN](https://img.shields.io/badge/ANN-2980B9?style=for-the-badge)
+![LSTM](https://img.shields.io/badge/LSTM-16A085?style=for-the-badge)
 <!--
 **manjunatha1108/manjunatha1108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
