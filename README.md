@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## Hi, I'm Manjunatha Lakshmaiah 👋
+BI Reporting | Data Analysis | Automation Professional
+I develop business intelligence solutions, transform data into actionable insights, and automate repetitive business processes using SQL, Power BI, Excel VBA, Python and Microsoft Power Platform.
 <!--
 **manjunatha1108/manjunatha1108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
